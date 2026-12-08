@@ -108,9 +108,7 @@ class MetaLink(object):
                         self.base_classifiers[i][j][k].append(deepcopy(model))
 
     def predict(self, X):
-        for i in range(0, self.n_loops):
-            pass
-        pass
+        return (self.predict_proba(X) >= 0.5).astype(int)
 
     def predict_proba(self, X):
         y_pred_proba = np.zeros((len(X), self.n_labels))
