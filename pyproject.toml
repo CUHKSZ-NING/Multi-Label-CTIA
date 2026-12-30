@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-label-ctia"
+version = "0.1.0"
+description = "Linked meta-classifiers for imbalanced multi-label learning and computerized tongue image analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "numpy>=1.26.4",
+    "scikit-learn>=1.4.2",
+    "imbalanced-learn>=0.12.4",
+    "iterative-stratification>=0.1.9",
+]
+
+[project.urls]
+Repository = "https://github.com/CUHKSZ-NING/Multi-Label-CTIA"
+Paper = "https://doi.org/10.1016/j.eswa.2025.130526"
+
+[tool.setuptools]
+packages = ["multi_label_ctia"]
+py-modules = ["MetaLink"]
